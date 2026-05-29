@@ -1,0 +1,32 @@
+C:\Users\rhyno\source\repos\MzansiTechContractors\MzansiTechContractors\bin\Debug\net10.0-windows\MzansiTechContractors.exe
+C:\Users\rhyno\source\repos\MzansiTechContractors\MzansiTechContractors\bin\Debug\net10.0-windows\MzansiTechContractors.deps.json
+C:\Users\rhyno\source\repos\MzansiTechContractors\MzansiTechContractors\bin\Debug\net10.0-windows\MzansiTechContractors.runtimeconfig.json
+C:\Users\rhyno\source\repos\MzansiTechContractors\MzansiTechContractors\bin\Debug\net10.0-windows\MzansiTechContractors.dll
+C:\Users\rhyno\source\repos\MzansiTechContractors\MzansiTechContractors\bin\Debug\net10.0-windows\MzansiTechContractors.pdb
+C:\Users\rhyno\source\repos\MzansiTechContractors\MzansiTechContractors\obj\Debug\net10.0-windows\MzansiTechContractors.Form1.resources
+C:\Users\rhyno\source\repos\MzansiTechContractors\MzansiTechContractors\obj\Debug\net10.0-windows\MzansiTechContractors.csproj.GenerateResource.cache
+C:\Users\rhyno\source\repos\MzansiTechContractors\MzansiTechContractors\obj\Debug\net10.0-windows\MzansiTechContractors.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rhyno\source\repos\MzansiTechContractors\MzansiTechContractors\obj\Debug\net10.0-windows\MzansiTechContractors.AssemblyInfoInputs.cache
+C:\Users\rhyno\source\repos\MzansiTechContractors\MzansiTechContractors\obj\Debug\net10.0-windows\MzansiTechContractors.AssemblyInfo.cs
+C:\Users\rhyno\source\repos\MzansiTechContractors\MzansiTechContractors\obj\Debug\net10.0-windows\MzansiTechContractors.csproj.CoreCompileInputs.cache
+C:\Users\rhyno\source\repos\MzansiTechContractors\MzansiTechContractors\obj\Debug\net10.0-windows\MzansiTechContractors.dll
+C:\Users\rhyno\source\repos\MzansiTechContractors\MzansiTechContractors\obj\Debug\net10.0-windows\refint\MzansiTechContractors.dll
+C:\Users\rhyno\source\repos\MzansiTechContractors\MzansiTechContractors\obj\Debug\net10.0-windows\MzansiTechContractors.pdb
+C:\Users\rhyno\source\repos\MzansiTechContractors\MzansiTechContractors\obj\Debug\net10.0-windows\MzansiTechContractors.genruntimeconfig.cache
+C:\Users\rhyno\source\repos\MzansiTechContractors\MzansiTechContractors\obj\Debug\net10.0-windows\ref\MzansiTechContractors.dll
+C:\Users\rhyno\Desktop\CTU 2025 YEAR 2 - Year 1 SOC\YEAR 2\PM\MzansiPayRollCalculatorCode\MzansiTechContractors\MzansiTechContractors\bin\Debug\net10.0-windows\MzansiTechContractors.exe
+C:\Users\rhyno\Desktop\CTU 2025 YEAR 2 - Year 1 SOC\YEAR 2\PM\MzansiPayRollCalculatorCode\MzansiTechContractors\MzansiTechContractors\bin\Debug\net10.0-windows\MzansiTechContractors.deps.json
+C:\Users\rhyno\Desktop\CTU 2025 YEAR 2 - Year 1 SOC\YEAR 2\PM\MzansiPayRollCalculatorCode\MzansiTechContractors\MzansiTechContractors\bin\Debug\net10.0-windows\MzansiTechContractors.runtimeconfig.json
+C:\Users\rhyno\Desktop\CTU 2025 YEAR 2 - Year 1 SOC\YEAR 2\PM\MzansiPayRollCalculatorCode\MzansiTechContractors\MzansiTechContractors\bin\Debug\net10.0-windows\MzansiTechContractors.dll
+C:\Users\rhyno\Desktop\CTU 2025 YEAR 2 - Year 1 SOC\YEAR 2\PM\MzansiPayRollCalculatorCode\MzansiTechContractors\MzansiTechContractors\bin\Debug\net10.0-windows\MzansiTechContractors.pdb
+C:\Users\rhyno\Desktop\CTU 2025 YEAR 2 - Year 1 SOC\YEAR 2\PM\MzansiPayRollCalculatorCode\MzansiTechContractors\MzansiTechContractors\obj\Debug\net10.0-windows\MzansiTechContractors.Form1.resources
+C:\Users\rhyno\Desktop\CTU 2025 YEAR 2 - Year 1 SOC\YEAR 2\PM\MzansiPayRollCalculatorCode\MzansiTechContractors\MzansiTechContractors\obj\Debug\net10.0-windows\MzansiTechContractors.csproj.GenerateResource.cache
+C:\Users\rhyno\Desktop\CTU 2025 YEAR 2 - Year 1 SOC\YEAR 2\PM\MzansiPayRollCalculatorCode\MzansiTechContractors\MzansiTechContractors\obj\Debug\net10.0-windows\MzansiTechContractors.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rhyno\Desktop\CTU 2025 YEAR 2 - Year 1 SOC\YEAR 2\PM\MzansiPayRollCalculatorCode\MzansiTechContractors\MzansiTechContractors\obj\Debug\net10.0-windows\MzansiTechContractors.AssemblyInfoInputs.cache
+C:\Users\rhyno\Desktop\CTU 2025 YEAR 2 - Year 1 SOC\YEAR 2\PM\MzansiPayRollCalculatorCode\MzansiTechContractors\MzansiTechContractors\obj\Debug\net10.0-windows\MzansiTechContractors.AssemblyInfo.cs
+C:\Users\rhyno\Desktop\CTU 2025 YEAR 2 - Year 1 SOC\YEAR 2\PM\MzansiPayRollCalculatorCode\MzansiTechContractors\MzansiTechContractors\obj\Debug\net10.0-windows\MzansiTechContractors.csproj.CoreCompileInputs.cache
+C:\Users\rhyno\Desktop\CTU 2025 YEAR 2 - Year 1 SOC\YEAR 2\PM\MzansiPayRollCalculatorCode\MzansiTechContractors\MzansiTechContractors\obj\Debug\net10.0-windows\MzansiTechContractors.dll
+C:\Users\rhyno\Desktop\CTU 2025 YEAR 2 - Year 1 SOC\YEAR 2\PM\MzansiPayRollCalculatorCode\MzansiTechContractors\MzansiTechContractors\obj\Debug\net10.0-windows\refint\MzansiTechContractors.dll
+C:\Users\rhyno\Desktop\CTU 2025 YEAR 2 - Year 1 SOC\YEAR 2\PM\MzansiPayRollCalculatorCode\MzansiTechContractors\MzansiTechContractors\obj\Debug\net10.0-windows\MzansiTechContractors.pdb
+C:\Users\rhyno\Desktop\CTU 2025 YEAR 2 - Year 1 SOC\YEAR 2\PM\MzansiPayRollCalculatorCode\MzansiTechContractors\MzansiTechContractors\obj\Debug\net10.0-windows\MzansiTechContractors.genruntimeconfig.cache
+C:\Users\rhyno\Desktop\CTU 2025 YEAR 2 - Year 1 SOC\YEAR 2\PM\MzansiPayRollCalculatorCode\MzansiTechContractors\MzansiTechContractors\obj\Debug\net10.0-windows\ref\MzansiTechContractors.dll

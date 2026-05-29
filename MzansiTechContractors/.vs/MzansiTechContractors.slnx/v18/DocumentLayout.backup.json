@@ -1,0 +1,127 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\rhyno\\Desktop\\CTU 2025 YEAR 2 - Year 1 SOC\\YEAR 2\\PM\\MzansiPayRollCalculatorCode\\MzansiTechContractors\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C14DA7E0-C912-56EC-0906-8F3F6531E813}|MzansiTechContractors\\MzansiTechContractors.csproj|c:\\users\\rhyno\\desktop\\ctu 2025 year 2 - year 1 soc\\year 2\\pm\\mzansipayrollcalculatorcode\\mzansitechcontractors\\mzansitechcontractors\\payrollcalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C14DA7E0-C912-56EC-0906-8F3F6531E813}|MzansiTechContractors\\MzansiTechContractors.csproj|solutionrelative:mzansitechcontractors\\payrollcalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3542C65-56C0-4ECF-B794-E7BA60248ACE}|MzansiPayRollSystem.Tests\\MzansiPayRollSystem.Tests.csproj|c:\\users\\rhyno\\desktop\\ctu 2025 year 2 - year 1 soc\\year 2\\pm\\mzansipayrollcalculatorcode\\mzansitechcontractors\\mzansipayrollsystem.tests\\payrolltests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3542C65-56C0-4ECF-B794-E7BA60248ACE}|MzansiPayRollSystem.Tests\\MzansiPayRollSystem.Tests.csproj|solutionrelative:mzansipayrollsystem.tests\\payrolltests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3542C65-56C0-4ECF-B794-E7BA60248ACE}|MzansiPayRollSystem.Tests\\MzansiPayRollSystem.Tests.csproj|c:\\users\\rhyno\\desktop\\ctu 2025 year 2 - year 1 soc\\year 2\\pm\\mzansipayrollcalculatorcode\\mzansitechcontractors\\mzansipayrollsystem.tests\\mzansipayrollsystem.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C3542C65-56C0-4ECF-B794-E7BA60248ACE}|MzansiPayRollSystem.Tests\\MzansiPayRollSystem.Tests.csproj|solutionrelative:mzansipayrollsystem.tests\\mzansipayrollsystem.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C14DA7E0-C912-56EC-0906-8F3F6531E813}|MzansiTechContractors\\MzansiTechContractors.csproj|c:\\users\\rhyno\\desktop\\ctu 2025 year 2 - year 1 soc\\year 2\\pm\\mzansipayrollcalculatorcode\\mzansitechcontractors\\mzansitechcontractors\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C14DA7E0-C912-56EC-0906-8F3F6531E813}|MzansiTechContractors\\MzansiTechContractors.csproj|solutionrelative:mzansitechcontractors\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A190BD1-D09E-4E98-B6A3-69839C83853D}|MzansiTechContractors\\MzansiTechContractors.csproj|C:\\Users\\rhyno\\Desktop\\CTU 2025 YEAR 2 - Year 1 SOC\\YEAR 2\\PM\\MzansiPayRollCalculatorCode\\MzansiTechContractors\\mzansitechcontractors\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1A190BD1-D09E-4E98-B6A3-69839C83853D}|MzansiTechContractors\\MzansiTechContractors.csproj|solutionrelative:mzansitechcontractors\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C14DA7E0-C912-56EC-0906-8F3F6531E813}|MzansiTechContractors\\MzansiTechContractors.csproj|c:\\users\\rhyno\\desktop\\ctu 2025 year 2 - year 1 soc\\year 2\\pm\\mzansipayrollcalculatorcode\\mzansitechcontractors\\mzansitechcontractors\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C14DA7E0-C912-56EC-0906-8F3F6531E813}|MzansiTechContractors\\MzansiTechContractors.csproj|solutionrelative:mzansitechcontractors\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MzansiPayRollSystem.Tests",
+              "DocumentMoniker": "C:\\Users\\rhyno\\Desktop\\CTU 2025 YEAR 2 - Year 1 SOC\\YEAR 2\\PM\\MzansiPayRollCalculatorCode\\MzansiTechContractors\\MzansiPayRollSystem.Tests\\MzansiPayRollSystem.Tests.csproj",
+              "RelativeDocumentMoniker": "MzansiPayRollSystem.Tests\\MzansiPayRollSystem.Tests.csproj",
+              "ToolTip": "C:\\Users\\rhyno\\Desktop\\CTU 2025 YEAR 2 - Year 1 SOC\\YEAR 2\\PM\\MzansiPayRollCalculatorCode\\MzansiTechContractors\\MzansiPayRollSystem.Tests\\MzansiPayRollSystem.Tests.csproj",
+              "RelativeToolTip": "MzansiPayRollSystem.Tests\\MzansiPayRollSystem.Tests.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-29T16:23:54.732Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PayRollTests.cs",
+              "DocumentMoniker": "C:\\Users\\rhyno\\Desktop\\CTU 2025 YEAR 2 - Year 1 SOC\\YEAR 2\\PM\\MzansiPayRollCalculatorCode\\MzansiTechContractors\\MzansiPayRollSystem.Tests\\PayRollTests.cs",
+              "RelativeDocumentMoniker": "MzansiPayRollSystem.Tests\\PayRollTests.cs",
+              "ToolTip": "C:\\Users\\rhyno\\Desktop\\CTU 2025 YEAR 2 - Year 1 SOC\\YEAR 2\\PM\\MzansiPayRollCalculatorCode\\MzansiTechContractors\\MzansiPayRollSystem.Tests\\PayRollTests.cs",
+              "RelativeToolTip": "MzansiPayRollSystem.Tests\\PayRollTests.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T16:06:34.62Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\rhyno\\Desktop\\CTU 2025 YEAR 2 - Year 1 SOC\\YEAR 2\\PM\\MzansiPayRollCalculatorCode\\MzansiTechContractors\\MzansiTechContractors\\Form1.cs",
+              "RelativeDocumentMoniker": "MzansiTechContractors\\Form1.cs",
+              "ToolTip": "C:\\Users\\rhyno\\Desktop\\CTU 2025 YEAR 2 - Year 1 SOC\\YEAR 2\\PM\\MzansiPayRollCalculatorCode\\MzansiTechContractors\\MzansiTechContractors\\Form1.cs [Design]",
+              "RelativeToolTip": "MzansiTechContractors\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T13:17:17.627Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PayRollCalculator.cs",
+              "DocumentMoniker": "C:\\Users\\rhyno\\Desktop\\CTU 2025 YEAR 2 - Year 1 SOC\\YEAR 2\\PM\\MzansiPayRollCalculatorCode\\MzansiTechContractors\\MzansiTechContractors\\PayRollCalculator.cs",
+              "RelativeDocumentMoniker": "MzansiTechContractors\\PayRollCalculator.cs",
+              "ToolTip": "C:\\Users\\rhyno\\Desktop\\CTU 2025 YEAR 2 - Year 1 SOC\\YEAR 2\\PM\\MzansiPayRollCalculatorCode\\MzansiTechContractors\\MzansiTechContractors\\PayRollCalculator.cs",
+              "RelativeToolTip": "MzansiTechContractors\\PayRollCalculator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T16:08:03.069Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\rhyno\\Desktop\\CTU 2025 YEAR 2 - Year 1 SOC\\YEAR 2\\PM\\MzansiPayRollCalculatorCode\\MzansiTechContractors\\MzansiTechContractors\\Form1.cs",
+              "RelativeDocumentMoniker": "MzansiTechContractors\\Form1.cs",
+              "ToolTip": "C:\\Users\\rhyno\\source\\repos\\MzansiTechContractors\\MzansiTechContractors\\Form1.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\source\\repos\\MzansiTechContractors\\MzansiTechContractors\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T15:35:39.148Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\rhyno\\Desktop\\CTU 2025 YEAR 2 - Year 1 SOC\\YEAR 2\\PM\\MzansiPayRollCalculatorCode\\MzansiTechContractors\\MzansiTechContractors\\Form1.cs",
+              "RelativeDocumentMoniker": "MzansiTechContractors\\Form1.cs",
+              "ToolTip": "C:\\Users\\rhyno\\Desktop\\CTU 2025 YEAR 2 - Year 1 SOC\\YEAR 2\\PM\\MzansiPayRollCalculatorCode\\MzansiTechContractors\\MzansiTechContractors\\Form1.cs",
+              "RelativeToolTip": "MzansiTechContractors\\Form1.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAtwEYAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T14:29:56.949Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

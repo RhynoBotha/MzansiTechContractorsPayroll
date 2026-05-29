@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="MzansiPayRollSystem.Tests/MzansiPayRollSystem.Tests.csproj" Id="c3542c65-56c0-4ecf-b794-e7ba60248ace" />
+  <Project Path="MzansiTechContractors/MzansiTechContractors.csproj" />
+</Solution>
